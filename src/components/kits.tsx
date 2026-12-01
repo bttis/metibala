@@ -56,12 +56,12 @@ export default function Kits({ affiliateRef }: { affiliateRef?: string }) {
 
         <div className="flex flex-col md:flex-row justify-center gap-8 w-full">
           <Product
-            title="3 FRASCOS + 2 GRÁTIS"
+            title="3 FRASCOS"
             subtitle="Resultados ainda melhores"
-            price={269.9}
-            installmentPrice={26.9}
+            price={199.9}
+            installmentPrice={19.9}
             cta="Comprar Agora"
-            imageUrl="/Cinco_Frascos_Libid_365_em_Estudio.png"
+            imageUrl="/tres-unidades.png"
             umamiEvent="click-kit-3"
             variantId={46632030666918}
             badge="Melhor Valor"
@@ -69,12 +69,12 @@ export default function Kits({ affiliateRef }: { affiliateRef?: string }) {
           />
 
           <Product
-            title="2 FRASCOS + 1 GRÁTIS"
+            title="2 FRASCOS"
             subtitle="Mais resultados, mais vitalidade"
-            price={179.9}
-            installmentPrice={17.9}
+            price={159.9}
+            installmentPrice={15.9}
             cta="Comprar Agora"
-            imageUrl="/tres-unidades.png"
+            imageUrl="/duas-unidades.png"
             umamiEvent="click-kit-2"
             variantId={46632028405926}
             mostPopular
